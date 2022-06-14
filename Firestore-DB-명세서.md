@@ -98,7 +98,7 @@
     <td> chapel </td>
     <td> int </td>
     <td></td>
-    <td> 채플수강 개수 </td>
+    <td> 채플이수 횟수 </td>
     <td></td>
   </tr>
   <tr>
@@ -169,7 +169,7 @@
     <td> chapel </td>
     <td> int </td>
     <td></td>
-    <td> 채플수강 개수 </td>
+    <td> 채플이수 횟수 </td>
     <td></td>
   </tr>
   <tr>
