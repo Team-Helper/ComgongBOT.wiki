@@ -9,7 +9,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 1 </td>
@@ -23,7 +22,6 @@
     <td></td>
     <td rowspan="7"> 이수체계도 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> imgAlt </td>
@@ -31,14 +29,12 @@
     <td></td>
     <td> 이미지 설명 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> imgURL </td>
     <td> varchar </td>
     <td></td>
     <td> 이미지 </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -56,7 +52,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 2 </td>
@@ -70,7 +65,6 @@
     <td></td>
     <td rowspan="7"> 교과과정 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
 </table>
 
@@ -87,7 +81,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 3 </td>
@@ -101,14 +94,12 @@
     <td></td>
     <td rowspan="7"> 외부IT 행사 및 교육 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> date </td>
     <td> varchar </td>
     <td></td>
     <td> 게시일 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -117,14 +108,12 @@
     <td></td>
     <td> 게시물 제목 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> url </td>
     <td> varchar </td>
     <td></td>
     <td> 게시물 URL </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -142,7 +131,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 4 </td>
@@ -156,14 +144,12 @@
     <td></td>
     <td rowspan="7"> 공학인증자료실 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> date </td>
     <td> varchar </td>
     <td></td>
     <td> 게시일 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -172,14 +158,12 @@
     <td></td>
     <td> 게시물 제목 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> url </td>
     <td> varchar </td>
     <td></td>
     <td> 게시물 URL </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -197,7 +181,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 5 </td>
@@ -211,14 +194,12 @@
     <td></td>
     <td rowspan="7"> 교수진 소개 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> img </td>
     <td> varchar </td>
     <td></td>
     <td> 이미지 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -227,14 +208,12 @@
     <td></td>
     <td> 연구실 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> name </td>
     <td> varchar </td>
     <td></td>
     <td> 이름 </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -252,7 +231,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 6 </td>
@@ -266,14 +244,12 @@
     <td></td>
     <td rowspan="7"> 자유게시판 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> date </td>
     <td> varchar </td>
     <td></td>
     <td> 게시일 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -282,14 +258,12 @@
     <td></td>
     <td> 게시물 제목 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> url </td>
     <td> varchar </td>
     <td></td>
     <td> 게시물 URL </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -307,7 +281,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 7 </td>
@@ -321,14 +294,12 @@
     <td></td>
     <td rowspan="7"> 새소식 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> date </td>
     <td> varchar </td>
     <td></td>
     <td> 게시일 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -337,14 +308,12 @@
     <td></td>
     <td> 게시물 제목 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> url </td>
     <td> varchar </td>
     <td></td>
     <td> 게시물 URL </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
@@ -362,7 +331,6 @@
     <td>필드특이사항</td>
     <td>테이블설명</td>
     <td>사용유무</td>
-    <td>비고</td>
   </tr>
   <tr>
     <td rowspan="8"> 8 </td>
@@ -376,14 +344,12 @@
     <td></td>
     <td rowspan="7"> 공지사항 </td>
     <td rowspan="7"> 사용중 </td>
-    <td></td>
   </tr>
   <tr>
     <td> date </td>
     <td> varchar </td>
     <td></td>
     <td> 게시일 </td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -392,14 +358,12 @@
     <td></td>
     <td> 게시물 제목 </td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td> url </td>
     <td> varchar </td>
     <td></td>
     <td> 게시물 URL </td>
-    <td></td>
     <td></td>
   </tr>
 </table>
