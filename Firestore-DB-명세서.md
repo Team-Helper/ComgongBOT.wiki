@@ -45,13 +45,6 @@
     <td></td>
   </tr>
   <tr>
-    <td> grade </td>
-    <td> int </td>
-    <td></td>
-    <td> 학년 </td>
-    <td></td>
-  </tr>
-  <tr>
     <td> status </td>
     <td> boolean </td>
     <td> TRUE </td>
