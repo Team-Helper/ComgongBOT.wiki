@@ -367,3 +367,38 @@
     <td></td>
   </tr>
 </table>
+
+***
+<table>
+  <tr>
+    <td>일련번호</td>
+    <td>테이블명</td>
+    <td>필드명</td>
+    <td>데이터타입</td>
+    <td>기본값</td>
+    <td>필드설명</td>
+    <td>필드특이사항</td>
+    <td>테이블설명</td>
+    <td>사용유무</td>
+  </tr>
+  <tr>
+    <td rowspan="8"> 8 </td>
+    <td rowspan="8"> officeInfo</td>
+  </tr>
+  <tr>
+    <td> address </td>
+    <td> varchar </td>
+    <td></td>
+    <td> 사무실 위치 </td>
+    <td></td>
+    <td rowspan="7"> 사무실 안내 </td>
+    <td rowspan="7"> 사용중 </td>
+  </tr>
+  <tr>
+    <td> tel </td>
+    <td> varchar </td>
+    <td></td>
+    <td> 사무실 전화번호 </td>
+    <td></td>
+  </tr>
+</table>
