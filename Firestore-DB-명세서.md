@@ -117,10 +117,27 @@
   </tr>
   <tr>
     <td> majorChoice </td>
-    <td> mapping </td>
-    <td> NULL </td>
+    <td> int </td>
+    <td></td>
     <td> 전공 선택 </td>
-    <td> 전공심화, 부전공, 복수전공 상태에 따른 개별 값 생성 </td>
+  </tr>
+  <tr>
+    <td> deepMajor </td>
+    <td> int </td>
+    <td></td>
+    <td> 전공 심화 </td>
+  </tr>
+  <tr>
+    <td> minorMajor </td>
+    <td> int </td>
+    <td></td>
+    <td> 부 전공 </td>
+  </tr>
+  <tr>
+    <td> dualMajor </td>
+    <td> int </td>
+    <td></td>
+    <td> 복수 전공 </td>
   </tr>
   <tr>
     <td> total </td>
