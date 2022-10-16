@@ -134,7 +134,7 @@
     <td> 부 전공 </td>
   </tr>
   <tr>
-    <td> dualMajor </td>
+    <td> doubleMajor </td>
     <td> int </td>
     <td></td>
     <td> 복수 전공 </td>
