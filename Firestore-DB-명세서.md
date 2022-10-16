@@ -12,16 +12,23 @@
   </tr>
   <tr>
     <td rowspan="8"> 1 </td>
-    <td rowspan="8"> Users </td>
+    <td rowspan="8"> users </td>
   </tr>
   <tr>
-    <td> userKey </td>
-    <td> varchar </td>
-    <td></td>
-    <td> 사용자 ID </td>
-    <td> 자동 할당 </td>
+    <td> minorStatus </td>
+    <td> boolean </td>
+    <td> FALSE </td>
+    <td> 부전공 상태 </td>
+    <td> 일반 인증 사용자 전용</td>
     <td rowspan="7"> 사용자 프로필 </td>
     <td rowspan="7"> 사용중 </td>
+  </tr>
+  <tr>
+    <td> doubleMajor-Status </td>
+    <td> boolean </td>
+    <td> FALSE </td>
+    <td> 복수전공 상태 </td>
+    <td>일반 인증 사용자 전용</td>
   </tr>
   <tr>
     <td> credits </td>
@@ -42,13 +49,6 @@
     <td> boolean </td>
     <td> TRUE </td>
     <td> 공학인증 여부 </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td> status </td>
-    <td> boolean </td>
-    <td> TRUE </td>
-    <td> 학적 상태 </td>
     <td></td>
   </tr>
   <tr>
@@ -79,10 +79,10 @@
     <td rowspan="12"> Credits </td>
   </tr>
   <tr>
-    <td> year </td>
-    <td> varchar </td>
+    <td> </td>
+    <td> </td>
     <td></td>
-    <td> 학년도 </td>
+    <td> </td>
     <td></td>
     <td rowspan="12"> 일반 인증 졸업이수조건 </td>
     <td rowspan="12"> 사용중 </td>
@@ -95,32 +95,32 @@
     <td></td>
   </tr>
   <tr>
-    <td> geA </td>
+    <td> electiveMust </td>
     <td> int </td>
     <td></td>
     <td> 교양 필수 </td>
     <td></td>
   </tr>
   <tr>
-    <td> geB </td>
+    <td> electiveChoice </td>
     <td> int </td>
     <td></td>
     <td> 교양 선택 </td>
     <td></td>
   </tr>
   <tr>
-    <td> majorA </td>
+    <td> majorMust </td>
     <td> int </td>
     <td></td>
     <td> 전공 필수 </td>
     <td></td>
   </tr>
   <tr>
-    <td> majorB </td>
-    <td> int </td>
-    <td></td>
-    <td> 교양 선택 </td>
-    <td></td>
+    <td> majorChoice </td>
+    <td> mapping </td>
+    <td> NULL </td>
+    <td> 전공 선택 </td>
+    <td> 전공심화, 부전공, 복수전공 상태에 따른 개별 값 생성 </td>
   </tr>
   <tr>
     <td> total </td>
@@ -150,12 +150,12 @@
     <td rowspan="12"> EngineeringCredits </td>
   </tr>
   <tr>
-    <td> year </td>
-    <td> varchar </td>
     <td></td>
-    <td> 학년도 </td>
     <td></td>
-    <td rowspan="12"> 공학 인증 졸업이수요조건 </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td rowspan="12"> 공학 인증 졸업이수조건 </td>
     <td rowspan="12"> 사용중 </td>
   </tr>
   <tr>
@@ -169,35 +169,35 @@
     <td> completionSystem </td>
     <td> mapping </td>
     <td> NULL </td>
-    <td> 최저이수요구표 이미지 및 설명 </td>
+    <td> 최저이수학점표 및 이수체계도 </td>
     <td></td>
   </tr>
   <tr>
-    <td> geA </td>
+    <td> electiveMust </td>
     <td> int </td>
     <td></td>
     <td> 교양 필수 </td>
     <td></td>
   </tr>
   <tr>
-    <td> geB </td>
+    <td> electiveChoice </td>
     <td> int </td>
     <td></td>
     <td> 교양 선택 </td>
     <td></td>
   </tr>
   <tr>
-    <td> majorA </td>
+    <td> majorMust </td>
     <td> int </td>
     <td></td>
     <td> 전공 필수 </td>
     <td></td>
   </tr>
   <tr>
-    <td> majorB </td>
+    <td> majorChoice </td>
     <td> int </td>
     <td></td>
-    <td> 교양 선택 </td>
+    <td> 전공 선택 </td>
     <td></td>
   </tr>
   <tr>
