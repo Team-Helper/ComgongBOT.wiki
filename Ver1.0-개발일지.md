@@ -378,4 +378,4 @@ switch/case 문을 이용해 사용자 요청문 내용을 구별 및 처리를 
 TMI
 ===
 ## Cold Start 이슈
-## 결제 요금 최적화 이슈
+## [결제 요금 최적화 이슈](https://stackoverflow.com/questions/63884429/how-to-delete-outdated-firebase-cloud-function-containers-from-gc-storage)
